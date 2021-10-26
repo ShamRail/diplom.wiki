@@ -36,6 +36,6 @@ docker-compose build
 ### 5. Run system
 
 ```
-docker-compose run -d
+docker-compose up -d
 ```
 <b>Note: </b> System is available to use after 45 seconds
